@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Compilar RPG",
+            "command": "C:/w64devkit/bin/gcc.exe",
+            "args": [
+                "-B", "C:/w64devkit/bin/",
+                "projeto1.c",
+                "-o", "output/projeto1.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
